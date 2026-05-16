@@ -1,4 +1,6 @@
 //  Test Funk / radio
+//  V1
+//  pfr / 16.5.2026
 radio.setGroup(1)
 input.onButtonPressed(Button.A, function on_button_pressed_a() {
     console.log("A: send str/val")

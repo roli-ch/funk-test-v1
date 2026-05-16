@@ -1,4 +1,6 @@
 # Test Funk / radio
+# V1
+# pfr / 16.5.2026
 
 radio.set_group(1)
 
